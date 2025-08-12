@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertambahan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #151a19, #585c5e);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .container {
+            background: #ffffff;
+            padding: 20px 30px;
+            border-radius: 12px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+            text-align: center;
+            width: 300px;
+            color: #2c3e50;
+        }
+        h2 {
+            color: #909090;
+            margin-bottom: 15px;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 2px solid #60643f;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+        input[type="text"]:focus {
+            border-color: #f1c40f;
+            box-shadow: 0 0 8px rgba(241, 196, 15, 0.6);
+        }
+        input[type="button"] {
+            width: 100%;
+            padding: 10px;
+            background: #968f73;
+            color: #2c3e50;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        input[type="button"]:hover {
+            background: #706552;
+            color: white;
+        }
+    </style>
+</head>
+<body>  
+    <div class="container">
+        <h2>Kalkulator Pertambahan</h2>
+        <input type="text" id="box1" placeholder="Angka pertama"><br/>
+        <input type="text" id="box2" placeholder="Angka kedua"><br/>
+        <input type="text" id="+" placeholder="Hasil" readonly><br/>
+        <input type="button" value="Tambah +" onclick="calcSum()"><br/>
+    </div>
+
+    <script src="kal.js"></script>
+</body>
+</html>
